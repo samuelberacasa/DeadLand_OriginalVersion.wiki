@@ -10,5 +10,8 @@ This is a zombie survival game.
 * The game consists of simple controls and quick and effective interactions so that the game is fluid and the gameplay apeals to users
 
 ![](https://github.com/samuelberacasa/DeadLand_OriginalVersion/blob/master/imagenes/demos/Deadland1.png)
+![](https://github.com/samuelberacasa/DeadLand_OriginalVersion/blob/master/imagenes/demos/Deadland2.png)
+![](https://github.com/samuelberacasa/DeadLand_OriginalVersion/blob/master/imagenes/demos/Deadland3.png)
+
 
 
